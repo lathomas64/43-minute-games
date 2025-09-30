@@ -1,0 +1,328 @@
+[gd_scene load_steps=3 format=3 uid="uid://b0yt20vg8vpi7"]
+
+[ext_resource type="Script" path="res://Board.cs" id="1_3mvcj"]
+[ext_resource type="PackedScene" uid="uid://psu5befiuddf" path="res://black_square.tscn" id="2_mkjc0"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Control2" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 320.0
+offset_bottom = 320.0
+
+[node name="Board" type="VBoxContainer" parent="Control2"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_3mvcj")
+
+[node name="Rank" type="HBoxContainer" parent="Control2/Board"]
+layout_mode = 2
+
+[node name="Black Square" parent="Control2/Board/Rank" instance=ExtResource("2_mkjc0")]
+layout_mode = 2
+
+[node name="White Square" type="ColorRect" parent="Control2/Board/Rank"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square2" type="ColorRect" parent="Control2/Board/Rank"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square2" type="ColorRect" parent="Control2/Board/Rank"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square3" type="ColorRect" parent="Control2/Board/Rank"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square3" type="ColorRect" parent="Control2/Board/Rank"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square4" type="ColorRect" parent="Control2/Board/Rank"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square4" type="ColorRect" parent="Control2/Board/Rank"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Rank2" type="HBoxContainer" parent="Control2/Board"]
+layout_mode = 2
+
+[node name="White Square" type="ColorRect" parent="Control2/Board/Rank2"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square" type="ColorRect" parent="Control2/Board/Rank2"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square2" type="ColorRect" parent="Control2/Board/Rank2"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square2" type="ColorRect" parent="Control2/Board/Rank2"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square3" type="ColorRect" parent="Control2/Board/Rank2"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square3" type="ColorRect" parent="Control2/Board/Rank2"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square4" type="ColorRect" parent="Control2/Board/Rank2"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square4" type="ColorRect" parent="Control2/Board/Rank2"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Rank3" type="HBoxContainer" parent="Control2/Board"]
+layout_mode = 2
+
+[node name="Black Square" type="ColorRect" parent="Control2/Board/Rank3"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square" type="ColorRect" parent="Control2/Board/Rank3"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square2" type="ColorRect" parent="Control2/Board/Rank3"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square2" type="ColorRect" parent="Control2/Board/Rank3"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square3" type="ColorRect" parent="Control2/Board/Rank3"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square3" type="ColorRect" parent="Control2/Board/Rank3"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square4" type="ColorRect" parent="Control2/Board/Rank3"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square4" type="ColorRect" parent="Control2/Board/Rank3"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Rank4" type="HBoxContainer" parent="Control2/Board"]
+layout_mode = 2
+
+[node name="White Square" type="ColorRect" parent="Control2/Board/Rank4"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square" type="ColorRect" parent="Control2/Board/Rank4"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square2" type="ColorRect" parent="Control2/Board/Rank4"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square2" type="ColorRect" parent="Control2/Board/Rank4"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square3" type="ColorRect" parent="Control2/Board/Rank4"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square3" type="ColorRect" parent="Control2/Board/Rank4"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square4" type="ColorRect" parent="Control2/Board/Rank4"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square4" type="ColorRect" parent="Control2/Board/Rank4"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Rank5" type="HBoxContainer" parent="Control2/Board"]
+layout_mode = 2
+
+[node name="Black Square" type="ColorRect" parent="Control2/Board/Rank5"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square" type="ColorRect" parent="Control2/Board/Rank5"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square2" type="ColorRect" parent="Control2/Board/Rank5"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square2" type="ColorRect" parent="Control2/Board/Rank5"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square3" type="ColorRect" parent="Control2/Board/Rank5"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square3" type="ColorRect" parent="Control2/Board/Rank5"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square4" type="ColorRect" parent="Control2/Board/Rank5"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square4" type="ColorRect" parent="Control2/Board/Rank5"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Rank6" type="HBoxContainer" parent="Control2/Board"]
+layout_mode = 2
+
+[node name="White Square" type="ColorRect" parent="Control2/Board/Rank6"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square" type="ColorRect" parent="Control2/Board/Rank6"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square2" type="ColorRect" parent="Control2/Board/Rank6"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square2" type="ColorRect" parent="Control2/Board/Rank6"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square3" type="ColorRect" parent="Control2/Board/Rank6"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square3" type="ColorRect" parent="Control2/Board/Rank6"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square4" type="ColorRect" parent="Control2/Board/Rank6"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square4" type="ColorRect" parent="Control2/Board/Rank6"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Rank7" type="HBoxContainer" parent="Control2/Board"]
+layout_mode = 2
+
+[node name="Black Square" type="ColorRect" parent="Control2/Board/Rank7"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square" type="ColorRect" parent="Control2/Board/Rank7"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square2" type="ColorRect" parent="Control2/Board/Rank7"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square2" type="ColorRect" parent="Control2/Board/Rank7"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square3" type="ColorRect" parent="Control2/Board/Rank7"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square3" type="ColorRect" parent="Control2/Board/Rank7"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square4" type="ColorRect" parent="Control2/Board/Rank7"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square4" type="ColorRect" parent="Control2/Board/Rank7"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Rank8" type="HBoxContainer" parent="Control2/Board"]
+layout_mode = 2
+
+[node name="White Square" type="ColorRect" parent="Control2/Board/Rank8"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square" type="ColorRect" parent="Control2/Board/Rank8"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square2" type="ColorRect" parent="Control2/Board/Rank8"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square2" type="ColorRect" parent="Control2/Board/Rank8"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square3" type="ColorRect" parent="Control2/Board/Rank8"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square3" type="ColorRect" parent="Control2/Board/Rank8"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="White Square4" type="ColorRect" parent="Control2/Board/Rank8"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="Black Square4" type="ColorRect" parent="Control2/Board/Rank8"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
