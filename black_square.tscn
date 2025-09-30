@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://co8o52k104yjg"]
+
+[node name="Black Square" type="ColorRect"]
+custom_minimum_size = Vector2(40, 40)
+color = Color(0, 0, 0, 1)
